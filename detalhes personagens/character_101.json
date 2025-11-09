@@ -1,0 +1,82 @@
+{
+    "id": 101,
+    "name": "Historia Reiss",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/6/65/Historia_Reiss_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210214220206",
+    "alias": [
+        "Christa Lenz",
+        "Goddess",
+        "True Queen of the Walls",
+        "Queen Historia"
+    ],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": 19,
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Alma",
+            "members": [
+                "https://api.attackontitanapi.com/characters/124",
+                "https://api.attackontitanapi.com/characters/122",
+                "https://api.attackontitanapi.com/characters/121",
+                "https://api.attackontitanapi.com/characters/120",
+                "https://api.attackontitanapi.com/characters/177",
+                "https://api.attackontitanapi.com/characters/184",
+                "https://api.attackontitanapi.com/characters/113",
+                "Unnamed grandfather",
+                "https://api.attackontitanapi.com/characters/104",
+                "https://api.attackontitanapi.com/characters/111",
+                "https://api.attackontitanapi.com/characters/110",
+                "https://api.attackontitanapi.com/characters/105",
+                "https://api.attackontitanapi.com/characters/108",
+                "https://api.attackontitanapi.com/characters/109",
+                "https://api.attackontitanapi.com/characters/107"
+            ]
+        }
+    ],
+    "birthplace": "Wall Sina",
+    "residence": "Wall Rose",
+    "status": "Alive",
+    "occupation": "Soldier",
+    "groups": [
+        {
+            "name": "Nobility",
+            "sub_groups": []
+        }
+    ],
+    "roles": [
+        ""
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/31",
+        "https://api.attackontitanapi.com/episodes/32",
+        "https://api.attackontitanapi.com/episodes/33",
+        "https://api.attackontitanapi.com/episodes/34",
+        "https://api.attackontitanapi.com/episodes/35",
+        "https://api.attackontitanapi.com/episodes/36",
+        "https://api.attackontitanapi.com/episodes/37",
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/39",
+        "https://api.attackontitanapi.com/episodes/40",
+        "https://api.attackontitanapi.com/episodes/42",
+        "https://api.attackontitanapi.com/episodes/43",
+        "https://api.attackontitanapi.com/episodes/44",
+        "https://api.attackontitanapi.com/episodes/45",
+        "https://api.attackontitanapi.com/episodes/46",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/48",
+        "https://api.attackontitanapi.com/episodes/54",
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/59",
+        "https://api.attackontitanapi.com/episodes/68",
+        "https://api.attackontitanapi.com/episodes/69",
+        "https://api.attackontitanapi.com/episodes/75",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/79",
+        "https://api.attackontitanapi.com/episodes/80",
+        "https://api.attackontitanapi.com/episodes/81",
+        "https://api.attackontitanapi.com/episodes/87"
+    ]
+}

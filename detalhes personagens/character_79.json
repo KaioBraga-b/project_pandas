@@ -1,0 +1,26 @@
+{
+    "id": 79,
+    "name": "Nack Tierce",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/7/7b/Nack_Tierce_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20130820190821",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/5",
+        "https://api.attackontitanapi.com/episodes/8",
+        "https://api.attackontitanapi.com/episodes/12",
+        "https://api.attackontitanapi.com/episodes/26",
+        "https://api.attackontitanapi.com/episodes/44"
+    ]
+}

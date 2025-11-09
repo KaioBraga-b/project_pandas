@@ -1,0 +1,31 @@
+{
+    "id": 84,
+    "name": "Carlo",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/1/1c/Carlo_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210118000338",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Marley",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [
+        {
+            "name": "Marleyan military",
+            "sub_groups": [
+                "Panzer Unit"
+            ]
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/65",
+        "https://api.attackontitanapi.com/episodes/66"
+    ]
+}

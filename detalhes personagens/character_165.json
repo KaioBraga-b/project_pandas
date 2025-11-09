@@ -1,0 +1,36 @@
+{
+    "id": 165,
+    "name": "Kuchel Ackermann",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/b/bc/Kuchel_Ackermann_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180923201145",
+    "alias": [
+        "Olympia"
+    ],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Ackermann family",
+            "members": [
+                "Unnamed grandfather",
+                "https://api.attackontitanapi.com/characters/57",
+                "https://api.attackontitanapi.com/characters/5",
+                "https://api.attackontitanapi.com/characters/164",
+                "https://api.attackontitanapi.com/characters/2"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Underground",
+    "status": "Deceased",
+    "occupation": "Prostitute",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/43",
+        "https://api.attackontitanapi.com/episodes/47"
+    ]
+}

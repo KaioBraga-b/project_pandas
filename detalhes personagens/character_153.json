@@ -1,0 +1,38 @@
+{
+    "id": 153,
+    "name": "Conny's father",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/2/21/Conny%27s_father_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180218093626",
+    "alias": [],
+    "species": [
+        "Titan (formerly human)"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "3m (Titan form)",
+    "relatives": [
+        {
+            "family": "Springer family",
+            "members": [
+                "Unnamed wife",
+                "https://api.attackontitanapi.com/characters/4",
+                "https://api.attackontitanapi.com/characters/155",
+                "https://api.attackontitanapi.com/characters/154"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Ragako",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/27",
+        "https://api.attackontitanapi.com/episodes/35",
+        "https://api.attackontitanapi.com/episodes/37",
+        "https://api.attackontitanapi.com/episodes/70",
+        "https://api.attackontitanapi.com/episodes/72",
+        "https://api.attackontitanapi.com/episodes/81",
+        "https://api.attackontitanapi.com/episodes/82"
+    ]
+}

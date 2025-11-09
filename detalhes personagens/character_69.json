@@ -1,0 +1,33 @@
+{
+    "id": 69,
+    "name": "Mitabi Jarnach",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/0/00/Mitabi_Jarnach_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20130615204653",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Trost District",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [
+        {
+            "name": "Garrison Regiment",
+            "sub_groups": [
+                "Elite Squad"
+            ]
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/11",
+        "https://api.attackontitanapi.com/episodes/12",
+        "https://api.attackontitanapi.com/episodes/13",
+        "https://api.attackontitanapi.com/episodes/52",
+        "https://api.attackontitanapi.com/episodes/84"
+    ]
+}

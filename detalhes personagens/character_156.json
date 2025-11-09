@@ -1,0 +1,22 @@
+{
+    "id": 156,
+    "name": "Wald",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/b/bf/Wald_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20220115131340",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Stohess District",
+    "status": "Deceased",
+    "occupation": "Hired thug",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/5"
+    ]
+}

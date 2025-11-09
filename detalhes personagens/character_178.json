@@ -1,0 +1,23 @@
+{
+    "id": 178,
+    "name": "Comrade D",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/6/60/Comrade_D_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20190629223254",
+    "alias": [],
+    "species": [
+        "Titan (formerly human)"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "3-4 m (Titan form)",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/5",
+        "https://api.attackontitanapi.com/episodes/57"
+    ]
+}

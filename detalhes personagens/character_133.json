@@ -1,0 +1,39 @@
+{
+    "id": 133,
+    "name": "Conny's mother",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/2/2a/Conny%27s_mother_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180218092824",
+    "alias": [],
+    "species": [
+        "Titan (formerly human)"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Springer family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/153",
+                "https://api.attackontitanapi.com/characters/4",
+                "https://api.attackontitanapi.com/characters/155",
+                "https://api.attackontitanapi.com/characters/154"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Ragako",
+    "status": "Alive",
+    "occupation": "Housewife",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/27",
+        "https://api.attackontitanapi.com/episodes/35",
+        "https://api.attackontitanapi.com/episodes/37",
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/48",
+        "https://api.attackontitanapi.com/episodes/72",
+        "https://api.attackontitanapi.com/episodes/82",
+        "https://api.attackontitanapi.com/episodes/83"
+    ]
+}

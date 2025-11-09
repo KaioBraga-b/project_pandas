@@ -1,0 +1,24 @@
+{
+    "id": 174,
+    "name": "Ramzi",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/d/df/Ramzi_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20230304063524",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/87",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

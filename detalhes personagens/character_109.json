@@ -1,0 +1,55 @@
+{
+    "id": 109,
+    "name": "Dirk Reiss",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/5/5b/Dirk_Reiss_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20200424231532",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": 14,
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Fritz family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/124",
+                "https://api.attackontitanapi.com/characters/122",
+                "https://api.attackontitanapi.com/characters/121",
+                "https://api.attackontitanapi.com/characters/120",
+                "https://api.attackontitanapi.com/characters/113",
+                "Unnnamed grandfather",
+                "https://api.attackontitanapi.com/characters/104",
+                "Unnamed mother",
+                "https://api.attackontitanapi.com/characters/111",
+                "https://api.attackontitanapi.com/characters/110",
+                "https://api.attackontitanapi.com/characters/105",
+                "https://api.attackontitanapi.com/characters/108",
+                "https://api.attackontitanapi.com/characters/107",
+                "https://api.attackontitanapi.com/characters/101"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Sina",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [
+        {
+            "name": "Nobility",
+            "sub_groups": []
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/42",
+        "https://api.attackontitanapi.com/episodes/43",
+        "https://api.attackontitanapi.com/episodes/44",
+        "https://api.attackontitanapi.com/episodes/45",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/59",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/79",
+        "https://api.attackontitanapi.com/episodes/80"
+    ]
+}

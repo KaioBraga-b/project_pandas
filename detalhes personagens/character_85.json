@@ -1,0 +1,26 @@
+{
+    "id": 85,
+    "name": "Calvi",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/b/b9/Calvi_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20201213220318",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Marley",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [
+        "Marleyan Military General"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/61",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/65"
+    ]
+}

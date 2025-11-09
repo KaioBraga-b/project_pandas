@@ -1,0 +1,23 @@
+{
+    "id": 162,
+    "name": "Bandits",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/9/91/Bandits_%28Anime%29_character_image_%28Leader%29.png/revision/latest/scale-to-width-down/350?cb=20180817201324",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Maria",
+    "status": "Deceased",
+    "occupation": "Human traffickers",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/6",
+        "https://api.attackontitanapi.com/episodes/79"
+    ]
+}

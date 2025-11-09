@@ -1,0 +1,41 @@
+{
+    "id": 181,
+    "name": "Fay Jaeger",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/f/f9/Fay_Jaeger_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20190610044451",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": 8,
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Jaeger family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/173",
+                "Unnamed mother",
+                "https://api.attackontitanapi.com/characters/160",
+                "https://api.attackontitanapi.com/characters/177",
+                "https://api.attackontitanapi.com/characters/161",
+                "https://api.attackontitanapi.com/characters/184",
+                "https://api.attackontitanapi.com/characters/188"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/56",
+        "https://api.attackontitanapi.com/episodes/57",
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/59",
+        "https://api.attackontitanapi.com/episodes/74",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/79"
+    ]
+}

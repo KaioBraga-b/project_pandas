@@ -1,0 +1,23 @@
+{
+    "id": 196,
+    "name": "Oliver",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/5/57/Oliver_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20220227213026",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/76",
+        "https://api.attackontitanapi.com/episodes/83"
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "id": 113,
+    "name": "Karl Fritz",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/c/c7/Karl_Fritz_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210110210300",
+    "alias": [
+        "145th King",
+        "King of the Walls",
+        "Founding Titan",
+        "cite_ref-e49_2-0",
+        "First King",
+        "King Reiss",
+        "King Fritz"
+    ],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Fritz family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/123",
+                "https://api.attackontitanapi.com/characters/124",
+                "https://api.attackontitanapi.com/characters/122",
+                "https://api.attackontitanapi.com/characters/121",
+                "https://api.attackontitanapi.com/characters/120",
+                "https://api.attackontitanapi.com/characters/177",
+                "https://api.attackontitanapi.com/characters/184",
+                "https://api.attackontitanapi.com/characters/112",
+                "https://api.attackontitanapi.com/characters/104",
+                "https://api.attackontitanapi.com/characters/111",
+                "https://api.attackontitanapi.com/characters/110",
+                "https://api.attackontitanapi.com/characters/101",
+                "https://api.attackontitanapi.com/characters/105",
+                "https://api.attackontitanapi.com/characters/109",
+                "https://api.attackontitanapi.com/characters/107",
+                "https://api.attackontitanapi.com/characters/108"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "King",
+    "groups": [
+        {
+            "name": "Nobility",
+            "sub_groups": []
+        }
+    ],
+    "roles": [
+        "",
+        "Founding Titans"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/44",
+        "https://api.attackontitanapi.com/episodes/64"
+    ]
+}

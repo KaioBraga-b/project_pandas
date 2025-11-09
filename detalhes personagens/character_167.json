@@ -1,0 +1,35 @@
+{
+    "id": 167,
+    "name": "Mr. Smith",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/0/06/Mr._Smith_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180805201400",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Smith family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/12"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "Teacher",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/39",
+        "https://api.attackontitanapi.com/episodes/40",
+        "https://api.attackontitanapi.com/episodes/42",
+        "https://api.attackontitanapi.com/episodes/49",
+        "https://api.attackontitanapi.com/episodes/51",
+        "https://api.attackontitanapi.com/episodes/55",
+        "https://api.attackontitanapi.com/episodes/56"
+    ]
+}

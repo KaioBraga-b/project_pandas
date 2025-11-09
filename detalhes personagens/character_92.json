@@ -1,0 +1,42 @@
+{
+    "id": 92,
+    "name": "Colt Grice",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/0/01/Colt_Grice_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20220403130406",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Grice family",
+            "members": [
+                "Unnamed father and mother",
+                "https://api.attackontitanapi.com/characters/89",
+                "https://api.attackontitanapi.com/characters/180"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Deceased",
+    "occupation": "Warrior",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/60",
+        "https://api.attackontitanapi.com/episodes/61",
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/65",
+        "https://api.attackontitanapi.com/episodes/67",
+        "https://api.attackontitanapi.com/episodes/70",
+        "https://api.attackontitanapi.com/episodes/75",
+        "https://api.attackontitanapi.com/episodes/76",
+        "https://api.attackontitanapi.com/episodes/77",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/86"
+    ]
+}

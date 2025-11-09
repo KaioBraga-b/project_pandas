@@ -1,0 +1,36 @@
+{
+    "id": 13,
+    "name": "Sandra",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/9/99/Sandra_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20190519180153",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [
+        {
+            "name": "Scout Regiment",
+            "sub_groups": [
+                "Klaus Squad"
+            ]
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/48",
+        "https://api.attackontitanapi.com/episodes/51",
+        "https://api.attackontitanapi.com/episodes/53",
+        "https://api.attackontitanapi.com/episodes/54",
+        "https://api.attackontitanapi.com/episodes/55",
+        "https://api.attackontitanapi.com/episodes/59",
+        "https://api.attackontitanapi.com/episodes/72",
+        "https://api.attackontitanapi.com/episodes/87"
+    ]
+}

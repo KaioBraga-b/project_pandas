@@ -1,0 +1,60 @@
+{
+    "id": 91,
+    "name": "Porco Galliard",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/0/0c/Porco_Galliard_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20201213215821",
+    "alias": [
+        "Jaw Titan",
+        "Jaw",
+        "Pock"
+    ],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "5 m (Jaw Titan form)",
+    "relatives": [
+        {
+            "family": "Galliard family",
+            "members": [
+                "Unnamed father",
+                "Unnamed mother",
+                "https://api.attackontitanapi.com/characters/96"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Deceased",
+    "occupation": "Warrior Candidate (戦士候補生 Senshi Kōho-sei?)",
+    "groups": [
+        {
+            "name": "Marleyan military",
+            "sub_groups": [
+                "Warriors"
+            ]
+        }
+    ],
+    "roles": [
+        "Jaw Titans"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/60",
+        "https://api.attackontitanapi.com/episodes/61",
+        "https://api.attackontitanapi.com/episodes/62",
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/65",
+        "https://api.attackontitanapi.com/episodes/66",
+        "https://api.attackontitanapi.com/episodes/67",
+        "https://api.attackontitanapi.com/episodes/70",
+        "https://api.attackontitanapi.com/episodes/74",
+        "https://api.attackontitanapi.com/episodes/75",
+        "https://api.attackontitanapi.com/episodes/76",
+        "https://api.attackontitanapi.com/episodes/77",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/86"
+    ]
+}

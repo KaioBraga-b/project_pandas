@@ -1,0 +1,28 @@
+{
+    "id": 189,
+    "name": "Wim",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/3/3f/Wim_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210308023322",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Alive",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/67",
+        "https://api.attackontitanapi.com/episodes/70",
+        "https://api.attackontitanapi.com/episodes/71",
+        "https://api.attackontitanapi.com/episodes/72",
+        "https://api.attackontitanapi.com/episodes/73",
+        "https://api.attackontitanapi.com/episodes/81",
+        "https://api.attackontitanapi.com/episodes/82"
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "id": 194,
+    "name": "Samuel Linke-Jackson",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/1/1c/Samuel_Linke-Jackson_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20220313214606",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "Snate",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/3",
+        "https://api.attackontitanapi.com/episodes/4",
+        "https://api.attackontitanapi.com/episodes/32",
+        "https://api.attackontitanapi.com/episodes/35",
+        "https://api.attackontitanapi.com/episodes/49",
+        "https://api.attackontitanapi.com/episodes/67",
+        "https://api.attackontitanapi.com/episodes/71",
+        "https://api.attackontitanapi.com/episodes/80",
+        "https://api.attackontitanapi.com/episodes/81",
+        "https://api.attackontitanapi.com/episodes/85",
+        "https://api.attackontitanapi.com/episodes/86"
+    ]
+}

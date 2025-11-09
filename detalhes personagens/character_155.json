@@ -1,0 +1,33 @@
+{
+    "id": 155,
+    "name": "Martin Springer",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/0/0f/Martin_Springer_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20220220224616",
+    "alias": [],
+    "species": [
+        "Titan (formerly human)"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Springer family",
+            "members": [
+                "Unnamed father",
+                "Unnamed mother",
+                "https://api.attackontitanapi.com/characters/4",
+                "https://api.attackontitanapi.com/characters/154"
+            ]
+        }
+    ],
+    "birthplace": "Ragako",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/27",
+        "https://api.attackontitanapi.com/episodes/82"
+    ]
+}

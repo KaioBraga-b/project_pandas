@@ -1,0 +1,59 @@
+{
+    "id": 177,
+    "name": "Dina Fritz",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/0/0e/Dina_Fritz_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20190617054955",
+    "alias": [],
+    "species": [
+        "Titan (formerly human)"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Fritz family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/123",
+                "https://api.attackontitanapi.com/characters/124",
+                "https://api.attackontitanapi.com/characters/122",
+                "https://api.attackontitanapi.com/characters/121",
+                "https://api.attackontitanapi.com/characters/120",
+                "https://api.attackontitanapi.com/characters/160",
+                "https://api.attackontitanapi.com/characters/184",
+                "https://api.attackontitanapi.com/characters/173",
+                "Unnamed mother-in-law",
+                "https://api.attackontitanapi.com/characters/181",
+                "https://api.attackontitanapi.com/characters/113",
+                "Unnnamed relative",
+                "https://api.attackontitanapi.com/characters/104",
+                "https://api.attackontitanapi.com/characters/111",
+                "https://api.attackontitanapi.com/characters/110",
+                "https://api.attackontitanapi.com/characters/105",
+                "https://api.attackontitanapi.com/characters/107",
+                "https://api.attackontitanapi.com/characters/109",
+                "https://api.attackontitanapi.com/characters/101"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [
+        {
+            "name": "Nobility",
+            "sub_groups": []
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/57",
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/62",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/68",
+        "https://api.attackontitanapi.com/episodes/74",
+        "https://api.attackontitanapi.com/episodes/79",
+        "https://api.attackontitanapi.com/episodes/87"
+    ]
+}

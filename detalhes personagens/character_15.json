@@ -1,0 +1,46 @@
+{
+    "id": 15,
+    "name": "Marlo Freudenberg",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/6/63/Marlo_Freudenberg_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20170514194208",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Sina",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [
+        {
+            "name": "Scout Regiment",
+            "sub_groups": [
+                "Klaus Squad"
+            ]
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/23",
+        "https://api.attackontitanapi.com/episodes/24",
+        "https://api.attackontitanapi.com/episodes/25",
+        "https://api.attackontitanapi.com/episodes/26",
+        "https://api.attackontitanapi.com/episodes/41",
+        "https://api.attackontitanapi.com/episodes/42",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/48",
+        "https://api.attackontitanapi.com/episodes/49",
+        "https://api.attackontitanapi.com/episodes/50",
+        "https://api.attackontitanapi.com/episodes/51",
+        "https://api.attackontitanapi.com/episodes/53",
+        "https://api.attackontitanapi.com/episodes/54",
+        "https://api.attackontitanapi.com/episodes/55",
+        "https://api.attackontitanapi.com/episodes/59",
+        "https://api.attackontitanapi.com/episodes/72",
+        "https://api.attackontitanapi.com/episodes/84",
+        "https://api.attackontitanapi.com/episodes/87"
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "id": 121,
+    "name": "Rose Fritz",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/c/ce/Rose_Fritz_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20220206221515",
+    "alias": [],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Fritz family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/123",
+                "https://api.attackontitanapi.com/characters/124",
+                "https://api.attackontitanapi.com/characters/122",
+                "https://api.attackontitanapi.com/characters/120"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/80"
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "id": 43,
+    "name": "Dieter Ness",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/2/28/Dieter_Ness_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20190518044644",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/16",
+        "https://api.attackontitanapi.com/episodes/17",
+        "https://api.attackontitanapi.com/episodes/18",
+        "https://api.attackontitanapi.com/episodes/20",
+        "https://api.attackontitanapi.com/episodes/21",
+        "https://api.attackontitanapi.com/episodes/53",
+        "https://api.attackontitanapi.com/episodes/84",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

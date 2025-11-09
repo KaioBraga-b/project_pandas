@@ -1,0 +1,30 @@
+{
+    "id": 158,
+    "name": "Armin's grandfather",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/c/cf/Armin%27s_grandfather_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20170812182615",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Arlelt family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/1",
+                "Unnamed son and daughter-in-law"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Rose Wall Maria",
+    "status": "Deceased",
+    "occupation": "Field Worker",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/2"
+    ]
+}

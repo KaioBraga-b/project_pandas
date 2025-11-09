@@ -1,0 +1,33 @@
+{
+    "id": 152,
+    "name": "Nick",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/b/b4/Nick_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20170416161720",
+    "alias": [
+        "Pastor Nick"
+    ],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Sina",
+    "status": "Deceased",
+    "occupation": "Pastor",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/1",
+        "https://api.attackontitanapi.com/episodes/14",
+        "https://api.attackontitanapi.com/episodes/25",
+        "https://api.attackontitanapi.com/episodes/26",
+        "https://api.attackontitanapi.com/episodes/27",
+        "https://api.attackontitanapi.com/episodes/28",
+        "https://api.attackontitanapi.com/episodes/33",
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/55"
+    ]
+}

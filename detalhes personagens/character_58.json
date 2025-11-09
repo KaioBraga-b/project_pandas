@@ -1,0 +1,36 @@
+{
+    "id": 58,
+    "name": "Caven",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/a/a1/Traute_Caven_character_image.png/revision/latest?cb=20161121205825",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Sina",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [
+        {
+            "name": "Military Police Regiment",
+            "sub_groups": [
+                "Anti-Personnel Control Squad"
+            ]
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/39",
+        "https://api.attackontitanapi.com/episodes/40",
+        "https://api.attackontitanapi.com/episodes/43",
+        "https://api.attackontitanapi.com/episodes/44",
+        "https://api.attackontitanapi.com/episodes/45",
+        "https://api.attackontitanapi.com/episodes/46",
+        "https://api.attackontitanapi.com/episodes/47"
+    ]
+}

@@ -1,0 +1,61 @@
+{
+    "id": 124,
+    "name": "Ymir Fritz",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/0/03/Ymir_Fritz_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20220123225542",
+    "alias": [
+        "Christa",
+        "Founding Titan",
+        "Founder Ymir"
+    ],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Fritz family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/123",
+                "https://api.attackontitanapi.com/characters/122",
+                "https://api.attackontitanapi.com/characters/121",
+                "https://api.attackontitanapi.com/characters/120",
+                "https://api.attackontitanapi.com/characters/113",
+                "https://api.attackontitanapi.com/characters/177",
+                "https://api.attackontitanapi.com/characters/184",
+                "Unnamed descendant",
+                "https://api.attackontitanapi.com/characters/104",
+                "https://api.attackontitanapi.com/characters/111",
+                "https://api.attackontitanapi.com/characters/110",
+                "https://api.attackontitanapi.com/characters/105",
+                "https://api.attackontitanapi.com/characters/108",
+                "https://api.attackontitanapi.com/characters/109",
+                "https://api.attackontitanapi.com/characters/107",
+                "https://api.attackontitanapi.com/characters/101"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "Slave",
+    "groups": [
+        {
+            "name": "Royal Government",
+            "sub_groups": []
+        }
+    ],
+    "roles": [
+        "Founding Titans"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/43",
+        "https://api.attackontitanapi.com/episodes/57",
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/80",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

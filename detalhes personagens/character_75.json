@@ -1,0 +1,23 @@
+{
+    "id": 75,
+    "name": "Tom",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/9/9d/Tom_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20130828152441",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/7",
+        "https://api.attackontitanapi.com/episodes/49"
+    ]
+}

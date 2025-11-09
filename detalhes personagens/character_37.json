@@ -1,0 +1,24 @@
+{
+    "id": 37,
+    "name": "Charrette",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/8/82/Charrette_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20200909023927",
+    "alias": [],
+    "species": [
+        "Horse"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "160 cm (at the withers)",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Horse",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/16",
+        "https://api.attackontitanapi.com/episodes/17",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

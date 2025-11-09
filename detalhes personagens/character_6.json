@@ -1,0 +1,27 @@
+{
+    "id": 6,
+    "name": "Buchwald",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/0/0b/Buchwald_character_image.png/revision/latest/scale-to-width-down/350?cb=20210412043251",
+    "alias": [],
+    "species": [
+        "Horse"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "160 cm (at the withers)",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Alive",
+    "occupation": "Horse",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/17",
+        "https://api.attackontitanapi.com/episodes/18",
+        "https://api.attackontitanapi.com/episodes/19",
+        "https://api.attackontitanapi.com/episodes/20",
+        "https://api.attackontitanapi.com/episodes/21",
+        "https://api.attackontitanapi.com/episodes/22"
+    ]
+}

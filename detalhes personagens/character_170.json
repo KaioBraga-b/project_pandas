@@ -1,0 +1,36 @@
+{
+    "id": 170,
+    "name": "Karina Braun",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/6/61/Karina_Braun_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20201213233835",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Unnamed Marleyan ex-lover",
+            "members": [
+                "https://api.attackontitanapi.com/characters/86",
+                "Unnamed brother",
+                "Unnamed sister-in-law",
+                "https://api.attackontitanapi.com/characters/90"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Alive",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/61",
+        "https://api.attackontitanapi.com/episodes/62",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/82",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

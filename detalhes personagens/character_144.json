@@ -1,0 +1,27 @@
+{
+    "id": 144,
+    "name": "Roy",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/8/87/Roy_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180812192345",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Sina",
+    "status": "Alive",
+    "occupation": "Journalist",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/41",
+        "https://api.attackontitanapi.com/episodes/42",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/56",
+        "https://api.attackontitanapi.com/episodes/59",
+        "https://api.attackontitanapi.com/episodes/70"
+    ]
+}

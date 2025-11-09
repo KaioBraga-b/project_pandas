@@ -1,0 +1,42 @@
+{
+    "id": 119,
+    "name": "Willy Tybur",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/5/5e/Willy_Tybur_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20201227222346",
+    "alias": [
+        "Lord Tybur",
+        "Kin of our savior"
+    ],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Tybur family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/118",
+                "https://api.attackontitanapi.com/characters/114",
+                "https://api.attackontitanapi.com/characters/115",
+                "https://api.attackontitanapi.com/characters/116",
+                "https://api.attackontitanapi.com/characters/117",
+                "Unnamed wife",
+                "Unnamed daughter"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Marley",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/61",
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/65",
+        "https://api.attackontitanapi.com/episodes/87"
+    ]
+}

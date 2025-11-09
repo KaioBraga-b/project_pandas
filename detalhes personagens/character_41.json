@@ -1,0 +1,51 @@
+{
+    "id": 41,
+    "name": "Gunther Schultz",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/9/97/Gunther_Schultz_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20130803135859",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Schultz family",
+            "members": [
+                "Unnamed mother",
+                "Unnamed grandfather"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [
+        {
+            "name": "Scout Regiment",
+            "sub_groups": [
+                "Special Operations Squad"
+            ]
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/9",
+        "https://api.attackontitanapi.com/episodes/16",
+        "https://api.attackontitanapi.com/episodes/17",
+        "https://api.attackontitanapi.com/episodes/18",
+        "https://api.attackontitanapi.com/episodes/19",
+        "https://api.attackontitanapi.com/episodes/20",
+        "https://api.attackontitanapi.com/episodes/21",
+        "https://api.attackontitanapi.com/episodes/24",
+        "https://api.attackontitanapi.com/episodes/25",
+        "https://api.attackontitanapi.com/episodes/44",
+        "https://api.attackontitanapi.com/episodes/45",
+        "https://api.attackontitanapi.com/episodes/53",
+        "https://api.attackontitanapi.com/episodes/72",
+        "https://api.attackontitanapi.com/episodes/84",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

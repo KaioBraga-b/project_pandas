@@ -1,0 +1,24 @@
+{
+    "id": 179,
+    "name": "Talking Titan",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/8/8e/Talking_Titan_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20170603204223",
+    "alias": [
+        "The Titan encountered by <a href="
+    ],
+    "species": [
+        "Titan (formerly human)"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "6m (Titan)",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Marley",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/35"
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "id": 57,
+    "name": "Kenny Ackermann",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/e/ee/Kenny_Ackermann_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180906041337",
+    "alias": [
+        "Kenny the Ripper"
+    ],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Ackermann family",
+            "members": [
+                "Unnamed grandfather",
+                "https://api.attackontitanapi.com/characters/165",
+                "https://api.attackontitanapi.com/characters/5",
+                "https://api.attackontitanapi.com/characters/164",
+                "https://api.attackontitanapi.com/characters/2"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Sina",
+    "status": "Deceased",
+    "occupation": "Serial killer",
+    "groups": [
+        {
+            "name": "Military Police Regiment",
+            "sub_groups": [
+                "Anti-Personnel Control Squad"
+            ]
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/39",
+        "https://api.attackontitanapi.com/episodes/40",
+        "https://api.attackontitanapi.com/episodes/43",
+        "https://api.attackontitanapi.com/episodes/44",
+        "https://api.attackontitanapi.com/episodes/45",
+        "https://api.attackontitanapi.com/episodes/46",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/49",
+        "https://api.attackontitanapi.com/episodes/55",
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/62",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/79"
+    ]
+}

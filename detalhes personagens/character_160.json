@@ -1,0 +1,64 @@
+{
+    "id": 160,
+    "name": "Grisha Jaeger",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/3/33/Grisha_Jaeger_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20170418234824",
+    "alias": [
+        "Attack Titan",
+        "Mysterious Titan",
+        "Founding Titan"
+    ],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Male",
+    "age": 39,
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Jaeger family",
+            "members": [
+                "Unnamed mother",
+                "https://api.attackontitanapi.com/characters/173",
+                "https://api.attackontitanapi.com/characters/181",
+                "https://api.attackontitanapi.com/characters/177",
+                "https://api.attackontitanapi.com/characters/161",
+                "https://api.attackontitanapi.com/characters/184",
+                "https://api.attackontitanapi.com/characters/188"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Shiganshina District Liberio  (former)",
+    "status": "Deceased",
+    "occupation": "Doctor",
+    "groups": [],
+    "roles": [
+        "Attack Titans",
+        "Founding Titans"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/1",
+        "https://api.attackontitanapi.com/episodes/2",
+        "https://api.attackontitanapi.com/episodes/6",
+        "https://api.attackontitanapi.com/episodes/9",
+        "https://api.attackontitanapi.com/episodes/12",
+        "https://api.attackontitanapi.com/episodes/13",
+        "https://api.attackontitanapi.com/episodes/43",
+        "https://api.attackontitanapi.com/episodes/44",
+        "https://api.attackontitanapi.com/episodes/45",
+        "https://api.attackontitanapi.com/episodes/48",
+        "https://api.attackontitanapi.com/episodes/49",
+        "https://api.attackontitanapi.com/episodes/50",
+        "https://api.attackontitanapi.com/episodes/56",
+        "https://api.attackontitanapi.com/episodes/57",
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/59",
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/74",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/79",
+        "https://api.attackontitanapi.com/episodes/80",
+        "https://api.attackontitanapi.com/episodes/87"
+    ]
+}

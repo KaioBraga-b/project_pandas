@@ -1,0 +1,38 @@
+{
+    "id": 25,
+    "name": "Nifa",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/7/79/Nifa_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180217182304",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [
+        {
+            "name": "Scout Regiment",
+            "sub_groups": [
+                "Fourth Squad"
+            ]
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/26",
+        "https://api.attackontitanapi.com/episodes/27",
+        "https://api.attackontitanapi.com/episodes/31",
+        "https://api.attackontitanapi.com/episodes/32",
+        "https://api.attackontitanapi.com/episodes/33",
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/39",
+        "https://api.attackontitanapi.com/episodes/53",
+        "https://api.attackontitanapi.com/episodes/84",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

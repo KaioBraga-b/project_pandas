@@ -1,0 +1,32 @@
+{
+    "id": 169,
+    "name": "Finger",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/2/2a/Finger_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20230304063746",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Finger family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/88"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Alive",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/61",
+        "https://api.attackontitanapi.com/episodes/75",
+        "https://api.attackontitanapi.com/episodes/82",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

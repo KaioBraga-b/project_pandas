@@ -1,0 +1,23 @@
+{
+    "id": 126,
+    "name": "Ellie",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/e/ea/Ellie_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20170713084822",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Calaneth District",
+    "status": "Alive",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/16",
+        "https://api.attackontitanapi.com/episodes/22"
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "id": 164,
+    "name": "Mikasa's father",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/d/db/Mikasa%27s_father_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20220115132327",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Ackermann family",
+            "members": [
+                "Unnamed wife",
+                "https://api.attackontitanapi.com/characters/2",
+                "Unnamed relative",
+                "https://api.attackontitanapi.com/characters/57",
+                "https://api.attackontitanapi.com/characters/165",
+                "https://api.attackontitanapi.com/characters/5"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Maria",
+    "status": "Deceased",
+    "occupation": "Hunter[2]",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/2",
+        "https://api.attackontitanapi.com/episodes/6",
+        "https://api.attackontitanapi.com/episodes/43"
+    ]
+}

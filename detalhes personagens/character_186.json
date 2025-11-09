@@ -1,0 +1,25 @@
+{
+    "id": 186,
+    "name": "Ogweno",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/f/f3/Ogweno_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20201227221843",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Unknown",
+    "occupation": "Ambassador",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/65",
+        "https://api.attackontitanapi.com/episodes/67"
+    ]
+}

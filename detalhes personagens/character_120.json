@@ -1,0 +1,33 @@
+{
+    "id": 120,
+    "name": "Sina Fritz",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/e/ef/Sina_Fritz_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20220206221516",
+    "alias": [],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Fritz family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/123",
+                "https://api.attackontitanapi.com/characters/124",
+                "https://api.attackontitanapi.com/characters/121",
+                "https://api.attackontitanapi.com/characters/122"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/80"
+    ]
+}

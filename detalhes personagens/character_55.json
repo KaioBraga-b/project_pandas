@@ -1,0 +1,28 @@
+{
+    "id": 55,
+    "name": "Roeg",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/8/86/Roeg_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210228223809",
+    "alias": [],
+    "species": [
+        "Titan (formerly human)"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/69",
+        "https://api.attackontitanapi.com/episodes/71",
+        "https://api.attackontitanapi.com/episodes/73",
+        "https://api.attackontitanapi.com/episodes/75",
+        "https://api.attackontitanapi.com/episodes/77",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/81"
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "id": 36,
+    "name": "Ivan",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/f/f6/Ivan_character_image.png/revision/latest/scale-to-width-down/350?cb=20170419000256",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/22"
+    ]
+}

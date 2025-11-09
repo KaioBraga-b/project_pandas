@@ -1,0 +1,22 @@
+{
+    "id": 175,
+    "name": "Halil",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/7/7a/Halil_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20230304063134",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

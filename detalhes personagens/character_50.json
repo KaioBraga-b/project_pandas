@@ -1,0 +1,27 @@
+{
+    "id": 50,
+    "name": "Waltz",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/9/9b/Waltz_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180218072330",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Sina",
+    "status": "Alive",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/14",
+        "https://api.attackontitanapi.com/episodes/23",
+        "https://api.attackontitanapi.com/episodes/24",
+        "https://api.attackontitanapi.com/episodes/25",
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/49"
+    ]
+}

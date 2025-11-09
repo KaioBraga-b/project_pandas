@@ -1,0 +1,32 @@
+{
+    "id": 61,
+    "name": "Kitz Woermann",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/1/1d/Kitz_Woermann_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20200630203518",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "",
+            "members": []
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Alive",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/5",
+        "https://api.attackontitanapi.com/episodes/7",
+        "https://api.attackontitanapi.com/episodes/9",
+        "https://api.attackontitanapi.com/episodes/10",
+        "https://api.attackontitanapi.com/episodes/11",
+        "https://api.attackontitanapi.com/episodes/28"
+    ]
+}

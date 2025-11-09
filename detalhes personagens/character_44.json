@@ -1,0 +1,28 @@
+{
+    "id": 44,
+    "name": "Luke Cis",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/9/98/Luke_Cis_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20130820191914",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/16",
+        "https://api.attackontitanapi.com/episodes/17",
+        "https://api.attackontitanapi.com/episodes/18",
+        "https://api.attackontitanapi.com/episodes/20",
+        "https://api.attackontitanapi.com/episodes/21",
+        "https://api.attackontitanapi.com/episodes/53",
+        "https://api.attackontitanapi.com/episodes/84"
+    ]
+}

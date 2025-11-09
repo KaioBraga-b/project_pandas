@@ -1,0 +1,40 @@
+{
+    "id": 143,
+    "name": "Flegel Reeves",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/5/52/Flegel_Reeves_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180820213600",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Reeves family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/151",
+                "Unnamed mother and sister"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Trost District",
+    "status": "Alive",
+    "occupation": "Merchant",
+    "groups": [],
+    "roles": [
+        "Reeves Company Boss"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/39",
+        "https://api.attackontitanapi.com/episodes/40",
+        "https://api.attackontitanapi.com/episodes/41",
+        "https://api.attackontitanapi.com/episodes/42",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/49",
+        "https://api.attackontitanapi.com/episodes/56",
+        "https://api.attackontitanapi.com/episodes/70"
+    ]
+}

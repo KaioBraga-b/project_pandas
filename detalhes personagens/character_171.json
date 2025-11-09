@@ -1,0 +1,27 @@
+{
+    "id": 171,
+    "name": "Reiner's father",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/5/53/Reiner%27s_father_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20201228095914",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Karina Braun",
+            "members": []
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Unknown",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/62"
+    ]
+}

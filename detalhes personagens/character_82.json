@@ -1,0 +1,44 @@
+{
+    "id": 82,
+    "name": "Theo Magath",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/1/11/Theo_Magath_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20201227230812",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Marley",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [
+        "Marleyan Military General",
+        "Warrior Unit Commander"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/60",
+        "https://api.attackontitanapi.com/episodes/61",
+        "https://api.attackontitanapi.com/episodes/62",
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/65",
+        "https://api.attackontitanapi.com/episodes/66",
+        "https://api.attackontitanapi.com/episodes/67",
+        "https://api.attackontitanapi.com/episodes/70",
+        "https://api.attackontitanapi.com/episodes/74",
+        "https://api.attackontitanapi.com/episodes/75",
+        "https://api.attackontitanapi.com/episodes/76",
+        "https://api.attackontitanapi.com/episodes/77",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/80",
+        "https://api.attackontitanapi.com/episodes/82",
+        "https://api.attackontitanapi.com/episodes/83",
+        "https://api.attackontitanapi.com/episodes/84",
+        "https://api.attackontitanapi.com/episodes/85",
+        "https://api.attackontitanapi.com/episodes/86"
+    ]
+}

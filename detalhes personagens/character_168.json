@@ -1,0 +1,35 @@
+{
+    "id": 168,
+    "name": "Leonhart",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/d/d7/Leonhart_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210110211803",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Leonhart family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/87"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Alive",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/23",
+        "https://api.attackontitanapi.com/episodes/25",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/80",
+        "https://api.attackontitanapi.com/episodes/81",
+        "https://api.attackontitanapi.com/episodes/82",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "id": 76,
+    "name": "Franz Kefka",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/d/db/Franz_Kefka_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20170627000538",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/4",
+        "https://api.attackontitanapi.com/episodes/5",
+        "https://api.attackontitanapi.com/episodes/6",
+        "https://api.attackontitanapi.com/episodes/32",
+        "https://api.attackontitanapi.com/episodes/84",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "id": 56,
+    "name": "Nile Dawk",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/0/0a/Nile_Dawk_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210228223822",
+    "alias": [],
+    "species": [
+        "Titan (formerly human)"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Marie Dawk",
+            "members": []
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Rose [1]",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/14",
+        "https://api.attackontitanapi.com/episodes/23",
+        "https://api.attackontitanapi.com/episodes/24",
+        "https://api.attackontitanapi.com/episodes/25",
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/39",
+        "https://api.attackontitanapi.com/episodes/41",
+        "https://api.attackontitanapi.com/episodes/42",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/49",
+        "https://api.attackontitanapi.com/episodes/51",
+        "https://api.attackontitanapi.com/episodes/54",
+        "https://api.attackontitanapi.com/episodes/56",
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/59",
+        "https://api.attackontitanapi.com/episodes/68",
+        "https://api.attackontitanapi.com/episodes/69",
+        "https://api.attackontitanapi.com/episodes/71",
+        "https://api.attackontitanapi.com/episodes/73",
+        "https://api.attackontitanapi.com/episodes/75",
+        "https://api.attackontitanapi.com/episodes/76",
+        "https://api.attackontitanapi.com/episodes/77",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/81"
+    ]
+}

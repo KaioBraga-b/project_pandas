@@ -1,0 +1,39 @@
+{
+    "id": 125,
+    "name": "Kiyomi Azumabito",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/e/e6/Kiyomi_Azumabito_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20230310223432",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Azumabito family",
+            "members": [
+                "Unnamed relative",
+                "https://api.attackontitanapi.com/characters/2"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Hizuru",
+    "status": "Alive",
+    "occupation": "Ambassador",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/69",
+        "https://api.attackontitanapi.com/episodes/70",
+        "https://api.attackontitanapi.com/episodes/71",
+        "https://api.attackontitanapi.com/episodes/84",
+        "https://api.attackontitanapi.com/episodes/85",
+        "https://api.attackontitanapi.com/episodes/86",
+        "https://api.attackontitanapi.com/episodes/87",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

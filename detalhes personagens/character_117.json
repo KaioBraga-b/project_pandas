@@ -1,0 +1,34 @@
+{
+    "id": 117,
+    "name": "Rico Tybur",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Tybur family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/119",
+                "https://api.attackontitanapi.com/characters/118",
+                "https://api.attackontitanapi.com/characters/114",
+                "https://api.attackontitanapi.com/characters/115",
+                "https://api.attackontitanapi.com/characters/116",
+                "Unnamed sister"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Marley",
+    "status": "Unknown",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/65"
+    ]
+}

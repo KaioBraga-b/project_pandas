@@ -1,0 +1,65 @@
+{
+    "id": 104,
+    "name": "Rod Reiss",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/4/48/Rod_Reiss_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180903032714",
+    "alias": [
+        "Lord Reiss",
+        "King of the Walls"
+    ],
+    "species": [
+        "Titan (formerly human)"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "120 m (Titan form)",
+    "relatives": [
+        {
+            "family": "Alma",
+            "members": [
+                "https://api.attackontitanapi.com/characters/124",
+                "https://api.attackontitanapi.com/characters/122",
+                "https://api.attackontitanapi.com/characters/121",
+                "https://api.attackontitanapi.com/characters/120",
+                "https://api.attackontitanapi.com/characters/113",
+                "Unnamed father",
+                "https://api.attackontitanapi.com/characters/111",
+                "Unnamed wife",
+                "https://api.attackontitanapi.com/characters/101",
+                "https://api.attackontitanapi.com/characters/110",
+                "https://api.attackontitanapi.com/characters/105",
+                "https://api.attackontitanapi.com/characters/108",
+                "https://api.attackontitanapi.com/characters/109",
+                "https://api.attackontitanapi.com/characters/107"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Sina",
+    "status": "Deceased",
+    "occupation": "King",
+    "groups": [
+        {
+            "name": "Nobility",
+            "sub_groups": []
+        }
+    ],
+    "roles": [
+        ""
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/39",
+        "https://api.attackontitanapi.com/episodes/40",
+        "https://api.attackontitanapi.com/episodes/42",
+        "https://api.attackontitanapi.com/episodes/43",
+        "https://api.attackontitanapi.com/episodes/44",
+        "https://api.attackontitanapi.com/episodes/45",
+        "https://api.attackontitanapi.com/episodes/46",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/48",
+        "https://api.attackontitanapi.com/episodes/59",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/79",
+        "https://api.attackontitanapi.com/episodes/80"
+    ]
+}

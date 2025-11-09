@@ -1,0 +1,36 @@
+{
+    "id": 138,
+    "name": "Djel Sannes",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/1/13/Djel_Sannes_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180722202626",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Sina",
+    "status": "Alive",
+    "occupation": "Soldier",
+    "groups": [
+        {
+            "name": "Military Police Regiment",
+            "sub_groups": [
+                "Interior Police"
+            ]
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/39",
+        "https://api.attackontitanapi.com/episodes/40",
+        "https://api.attackontitanapi.com/episodes/46",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/48",
+        "https://api.attackontitanapi.com/episodes/70",
+        "https://api.attackontitanapi.com/episodes/83"
+    ]
+}

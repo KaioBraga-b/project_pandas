@@ -1,0 +1,30 @@
+{
+    "id": 64,
+    "name": "Phil",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/4/49/Phil_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20170514200921",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Unknown",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/4",
+        "https://api.attackontitanapi.com/episodes/9",
+        "https://api.attackontitanapi.com/episodes/28",
+        "https://api.attackontitanapi.com/episodes/31",
+        "https://api.attackontitanapi.com/episodes/32",
+        "https://api.attackontitanapi.com/episodes/33",
+        "https://api.attackontitanapi.com/episodes/34",
+        "https://api.attackontitanapi.com/episodes/35",
+        "https://api.attackontitanapi.com/episodes/36"
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "id": 172,
+    "name": "Grisha's mother",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/c/c4/Grisha%27s_mother_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20201214005136",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Jaeger family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/173",
+                "https://api.attackontitanapi.com/characters/160",
+                "https://api.attackontitanapi.com/characters/181",
+                "https://api.attackontitanapi.com/characters/161",
+                "https://api.attackontitanapi.com/characters/177",
+                "https://api.attackontitanapi.com/characters/188",
+                "https://api.attackontitanapi.com/characters/184"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/56",
+        "https://api.attackontitanapi.com/episodes/57",
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/61",
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/74",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": 11,
+    "name": "Lobov",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/6/6b/Lobov_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210201012057",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/10",
+        "https://api.attackontitanapi.com/episodes/11",
+        "https://api.attackontitanapi.com/episodes/67"
+    ]
+}

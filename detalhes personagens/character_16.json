@@ -1,0 +1,30 @@
+{
+    "id": 16,
+    "name": "Tomas",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/9/90/Tomas_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180217182612",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [
+        {
+            "name": "Scout Regiment",
+            "sub_groups": [
+                "Squad Miche"
+            ]
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/26",
+        "https://api.attackontitanapi.com/episodes/84"
+    ]
+}

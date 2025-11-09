@@ -1,0 +1,87 @@
+{
+    "id": 95,
+    "name": "Bertholdt Hoover",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/5/56/Bertholdt_Hoover_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20190513182108",
+    "alias": [
+        "Colossal Titan",
+        "Bertl"
+    ],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Male",
+    "age": 16,
+    "height": "60 m (Titan form)",
+    "relatives": [],
+    "birthplace": "Liberio",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [
+        {
+            "name": "Marleyan military",
+            "sub_groups": [
+                "Warriors"
+            ]
+        }
+    ],
+    "roles": [
+        "Colossal Titans"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/2",
+        "https://api.attackontitanapi.com/episodes/3",
+        "https://api.attackontitanapi.com/episodes/4",
+        "https://api.attackontitanapi.com/episodes/5",
+        "https://api.attackontitanapi.com/episodes/7",
+        "https://api.attackontitanapi.com/episodes/8",
+        "https://api.attackontitanapi.com/episodes/9",
+        "https://api.attackontitanapi.com/episodes/10",
+        "https://api.attackontitanapi.com/episodes/11",
+        "https://api.attackontitanapi.com/episodes/12",
+        "https://api.attackontitanapi.com/episodes/13",
+        "https://api.attackontitanapi.com/episodes/16",
+        "https://api.attackontitanapi.com/episodes/17",
+        "https://api.attackontitanapi.com/episodes/18",
+        "https://api.attackontitanapi.com/episodes/20",
+        "https://api.attackontitanapi.com/episodes/21",
+        "https://api.attackontitanapi.com/episodes/22",
+        "https://api.attackontitanapi.com/episodes/25",
+        "https://api.attackontitanapi.com/episodes/26",
+        "https://api.attackontitanapi.com/episodes/27",
+        "https://api.attackontitanapi.com/episodes/28",
+        "https://api.attackontitanapi.com/episodes/29",
+        "https://api.attackontitanapi.com/episodes/30",
+        "https://api.attackontitanapi.com/episodes/31",
+        "https://api.attackontitanapi.com/episodes/32",
+        "https://api.attackontitanapi.com/episodes/33",
+        "https://api.attackontitanapi.com/episodes/34",
+        "https://api.attackontitanapi.com/episodes/35",
+        "https://api.attackontitanapi.com/episodes/36",
+        "https://api.attackontitanapi.com/episodes/37",
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/40",
+        "https://api.attackontitanapi.com/episodes/42",
+        "https://api.attackontitanapi.com/episodes/46",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/48",
+        "https://api.attackontitanapi.com/episodes/49",
+        "https://api.attackontitanapi.com/episodes/50",
+        "https://api.attackontitanapi.com/episodes/51",
+        "https://api.attackontitanapi.com/episodes/52",
+        "https://api.attackontitanapi.com/episodes/53",
+        "https://api.attackontitanapi.com/episodes/54",
+        "https://api.attackontitanapi.com/episodes/55",
+        "https://api.attackontitanapi.com/episodes/56",
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/60",
+        "https://api.attackontitanapi.com/episodes/61",
+        "https://api.attackontitanapi.com/episodes/62",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/74",
+        "https://api.attackontitanapi.com/episodes/75",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/85"
+    ]
+}

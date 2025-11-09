@@ -1,0 +1,30 @@
+{
+    "id": 130,
+    "name": "Jean's mother",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/4/4a/Jean%27s_mother_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20170415060502",
+    "alias": [
+        "Huma"
+    ],
+    "species": [
+        "Human"
+    ],
+    "gender": "unknown",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Kirschtein family",
+            "members": [
+                "Unnamed husband",
+                "https://api.attackontitanapi.com/characters/3"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Alive",
+    "occupation": "Housewife",
+    "groups": [],
+    "roles": [],
+    "episodes": []
+}

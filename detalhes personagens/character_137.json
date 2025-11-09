@@ -1,0 +1,24 @@
+{
+    "id": 137,
+    "name": "Ralph",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/3/34/Ralph_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20220115123227",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Sina",
+    "status": "Alive",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/39",
+        "https://api.attackontitanapi.com/episodes/40"
+    ]
+}

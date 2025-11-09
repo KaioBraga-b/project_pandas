@@ -1,0 +1,22 @@
+{
+    "id": 199,
+    "name": "Helos",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/8/84/Helos_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20201227205802",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Marley",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/63"
+    ]
+}

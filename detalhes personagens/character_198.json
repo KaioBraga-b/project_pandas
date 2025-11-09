@@ -1,0 +1,25 @@
+{
+    "id": 198,
+    "name": "Beane",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/6/69/Beane_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20130820185404",
+    "alias": [],
+    "species": [
+        "Titan"
+    ],
+    "gender": "unknown",
+    "age": "unknown",
+    "height": "7m",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/13",
+        "https://api.attackontitanapi.com/episodes/15",
+        "https://api.attackontitanapi.com/episodes/23",
+        "https://api.attackontitanapi.com/episodes/24"
+    ]
+}

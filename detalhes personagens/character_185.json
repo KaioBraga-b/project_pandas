@@ -1,0 +1,24 @@
+{
+    "id": 185,
+    "name": "Greiz",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/d/de/Greiz_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210308022540",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/69",
+        "https://api.attackontitanapi.com/episodes/72",
+        "https://api.attackontitanapi.com/episodes/75"
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "id": 63,
+    "name": "Carsten",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/f/f3/Carsten_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180925125809",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Orvud District",
+    "status": "Alive",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/45",
+        "https://api.attackontitanapi.com/episodes/46"
+    ]
+}

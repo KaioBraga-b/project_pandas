@@ -1,0 +1,35 @@
+{
+    "id": 192,
+    "name": "Louise",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/4/4a/Louise_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210221215352",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "",
+            "members": []
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Trost District",
+    "status": "Unknown",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/65",
+        "https://api.attackontitanapi.com/episodes/66",
+        "https://api.attackontitanapi.com/episodes/67",
+        "https://api.attackontitanapi.com/episodes/70",
+        "https://api.attackontitanapi.com/episodes/71",
+        "https://api.attackontitanapi.com/episodes/77",
+        "https://api.attackontitanapi.com/episodes/80",
+        "https://api.attackontitanapi.com/episodes/81",
+        "https://api.attackontitanapi.com/episodes/83"
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "id": 159,
+    "name": "Alma",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/0/0f/Alma_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180805194520",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Rod Reiss",
+            "members": []
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Sina",
+    "status": "Deceased",
+    "occupation": "Escort",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/39",
+        "https://api.attackontitanapi.com/episodes/40",
+        "https://api.attackontitanapi.com/episodes/44",
+        "https://api.attackontitanapi.com/episodes/46",
+        "https://api.attackontitanapi.com/episodes/47"
+    ]
+}

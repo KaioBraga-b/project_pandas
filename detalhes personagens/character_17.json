@@ -1,0 +1,23 @@
+{
+    "id": 17,
+    "name": "Dieter",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/8/83/Dieter_character_image.png/revision/latest/scale-to-width-down/350?cb=20190520014953",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/22",
+        "https://api.attackontitanapi.com/episodes/53"
+    ]
+}

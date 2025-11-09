@@ -1,0 +1,34 @@
+{
+    "id": 42,
+    "name": "Darius Baer Walbrunn",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/c/c9/Darius_Baer_Walbrunn_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20131002200049",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [
+        {
+            "name": "Scout Regiment",
+            "sub_groups": [
+                "Squad Darius"
+            ]
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/16",
+        "https://api.attackontitanapi.com/episodes/18",
+        "https://api.attackontitanapi.com/episodes/20",
+        "https://api.attackontitanapi.com/episodes/21",
+        "https://api.attackontitanapi.com/episodes/53",
+        "https://api.attackontitanapi.com/episodes/84"
+    ]
+}

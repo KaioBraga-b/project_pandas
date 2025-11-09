@@ -1,0 +1,22 @@
+{
+    "id": 45,
+    "name": "Ilse Langnar",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/7/7b/Ilse_Langnar_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20160912013035",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/53"
+    ]
+}

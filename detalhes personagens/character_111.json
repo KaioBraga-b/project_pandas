@@ -1,0 +1,58 @@
+{
+    "id": 111,
+    "name": "Uri Reiss",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/a/a9/Uri_Reiss_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180923225103",
+    "alias": [
+        "King of the Walls",
+        "Founding Titan"
+    ],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Fritz family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/124",
+                "https://api.attackontitanapi.com/characters/122",
+                "https://api.attackontitanapi.com/characters/121",
+                "https://api.attackontitanapi.com/characters/120",
+                "https://api.attackontitanapi.com/characters/113",
+                "Unnamed father",
+                "https://api.attackontitanapi.com/characters/104",
+                "https://api.attackontitanapi.com/characters/101",
+                "https://api.attackontitanapi.com/characters/110",
+                "https://api.attackontitanapi.com/characters/105",
+                "https://api.attackontitanapi.com/characters/108",
+                "https://api.attackontitanapi.com/characters/109",
+                "https://api.attackontitanapi.com/characters/107",
+                "Unnamed sister-in-law"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Sina",
+    "status": "Deceased",
+    "occupation": "King",
+    "groups": [
+        {
+            "name": "Nobility",
+            "sub_groups": []
+        }
+    ],
+    "roles": [
+        "",
+        "Founding Titans"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/44",
+        "https://api.attackontitanapi.com/episodes/46",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/64"
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "id": 98,
+    "name": "Eren Kruger",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/e/e0/Eren_Kruger_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20190710114951",
+    "alias": [
+        "Attack Titan",
+        "The Owl"
+    ],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "15 m (Attack Titan form)",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Marley",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [
+        "Attack Titans"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/57",
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/59",
+        "https://api.attackontitanapi.com/episodes/79"
+    ]
+}

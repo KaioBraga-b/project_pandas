@@ -1,0 +1,25 @@
+{
+    "id": 187,
+    "name": "Nambia",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/6/61/Nambia_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20201227221431",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Unknown",
+    "occupation": "Ambassador",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/65",
+        "https://api.attackontitanapi.com/episodes/67"
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "id": 96,
+    "name": "Marcel Galliard",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/2/2c/Marcel_Galliard_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20201221183921",
+    "alias": [
+        "Jaw Titan",
+        "Jaw"
+    ],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "5 m (Jaw Titan form)",
+    "relatives": [
+        {
+            "family": "Galliard family",
+            "members": [
+                "Unnamed father",
+                "Unnamed mother",
+                "https://api.attackontitanapi.com/characters/91"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Deceased",
+    "occupation": "Warrior",
+    "groups": [
+        {
+            "name": "Marleyan military",
+            "sub_groups": [
+                "Warriors"
+            ]
+        }
+    ],
+    "roles": [
+        "Jaw Titans"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/29",
+        "https://api.attackontitanapi.com/episodes/35",
+        "https://api.attackontitanapi.com/episodes/58",
+        "https://api.attackontitanapi.com/episodes/61",
+        "https://api.attackontitanapi.com/episodes/62",
+        "https://api.attackontitanapi.com/episodes/74",
+        "https://api.attackontitanapi.com/episodes/78"
+    ]
+}

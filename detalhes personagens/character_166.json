@@ -1,0 +1,34 @@
+{
+    "id": 166,
+    "name": "Kenny's grandpa",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/d/d0/Kenny%27s_grandpa_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180826213649",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Ackermann family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/57",
+                "https://api.attackontitanapi.com/characters/165",
+                "https://api.attackontitanapi.com/characters/5",
+                "Unnamed relative",
+                "https://api.attackontitanapi.com/characters/2"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "unknown",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/43",
+        "https://api.attackontitanapi.com/episodes/47"
+    ]
+}

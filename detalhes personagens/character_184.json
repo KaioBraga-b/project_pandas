@@ -1,0 +1,87 @@
+{
+    "id": 184,
+    "name": "Zeke Jaeger",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/4/40/Zeke_Jaeger_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20221009190448",
+    "alias": [
+        "Beast Titan",
+        "Monkey",
+        "Wonderboy",
+        "Beardo"
+    ],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Male",
+    "age": 29,
+    "height": "17 m (Titan form)",
+    "relatives": [
+        {
+            "family": "Jaeger family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/160",
+                "https://api.attackontitanapi.com/characters/188",
+                "https://api.attackontitanapi.com/characters/181",
+                "https://api.attackontitanapi.com/characters/173",
+                "Unnamed grandmother",
+                "https://api.attackontitanapi.com/characters/177",
+                "https://api.attackontitanapi.com/characters/124",
+                "https://api.attackontitanapi.com/characters/113",
+                "Unnamed relative",
+                "https://api.attackontitanapi.com/characters/104",
+                "https://api.attackontitanapi.com/characters/111",
+                "https://api.attackontitanapi.com/characters/110",
+                "https://api.attackontitanapi.com/characters/105",
+                "https://api.attackontitanapi.com/characters/107",
+                "https://api.attackontitanapi.com/characters/109",
+                "https://api.attackontitanapi.com/characters/101"
+            ]
+        }
+    ],
+    "birthplace": "Liberio",
+    "residence": "Marley",
+    "status": "Alive",
+    "occupation": "unknown",
+    "groups": [
+        {
+            "name": "Anti-Marleyan Volunteers",
+            "sub_groups": []
+        }
+    ],
+    "roles": [
+        "Beast Titans"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/37",
+        "https://api.attackontitanapi.com/episodes/47",
+        "https://api.attackontitanapi.com/episodes/49",
+        "https://api.attackontitanapi.com/episodes/50",
+        "https://api.attackontitanapi.com/episodes/51",
+        "https://api.attackontitanapi.com/episodes/52",
+        "https://api.attackontitanapi.com/episodes/53",
+        "https://api.attackontitanapi.com/episodes/54",
+        "https://api.attackontitanapi.com/episodes/55",
+        "https://api.attackontitanapi.com/episodes/57",
+        "https://api.attackontitanapi.com/episodes/60",
+        "https://api.attackontitanapi.com/episodes/61",
+        "https://api.attackontitanapi.com/episodes/62",
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/66",
+        "https://api.attackontitanapi.com/episodes/67",
+        "https://api.attackontitanapi.com/episodes/68",
+        "https://api.attackontitanapi.com/episodes/69",
+        "https://api.attackontitanapi.com/episodes/72",
+        "https://api.attackontitanapi.com/episodes/73",
+        "https://api.attackontitanapi.com/episodes/74",
+        "https://api.attackontitanapi.com/episodes/75",
+        "https://api.attackontitanapi.com/episodes/76",
+        "https://api.attackontitanapi.com/episodes/77",
+        "https://api.attackontitanapi.com/episodes/78",
+        "https://api.attackontitanapi.com/episodes/79",
+        "https://api.attackontitanapi.com/episodes/80",
+        "https://api.attackontitanapi.com/episodes/86",
+        "https://api.attackontitanapi.com/episodes/87",
+        "https://api.attackontitanapi.com/episodes/88"
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "id": 93,
+    "name": "Udo",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/e/ef/Udo_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20201227225914",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Deceased",
+    "occupation": "Warrior",
+    "groups": [
+        {
+            "name": "Marleyan military",
+            "sub_groups": [
+                "Warriors"
+            ]
+        }
+    ],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/60",
+        "https://api.attackontitanapi.com/episodes/61",
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/64",
+        "https://api.attackontitanapi.com/episodes/65",
+        "https://api.attackontitanapi.com/episodes/67",
+        "https://api.attackontitanapi.com/episodes/86"
+    ]
+}

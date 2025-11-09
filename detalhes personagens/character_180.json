@@ -1,0 +1,32 @@
+{
+    "id": 180,
+    "name": "Grice",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/7/72/Grice_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20190710181115",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Grice family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/92",
+                "https://api.attackontitanapi.com/characters/89"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/57",
+        "https://api.attackontitanapi.com/episodes/74",
+        "https://api.attackontitanapi.com/episodes/79"
+    ]
+}

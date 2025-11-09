@@ -1,0 +1,41 @@
+{
+    "id": 132,
+    "name": "Kaya",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/f/f1/Kaya_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210221220314",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Braus family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/131",
+                "https://api.attackontitanapi.com/characters/147",
+                "https://api.attackontitanapi.com/characters/10"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Rose",
+    "status": "Alive",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/27",
+        "https://api.attackontitanapi.com/episodes/68",
+        "https://api.attackontitanapi.com/episodes/70",
+        "https://api.attackontitanapi.com/episodes/71",
+        "https://api.attackontitanapi.com/episodes/72",
+        "https://api.attackontitanapi.com/episodes/73",
+        "https://api.attackontitanapi.com/episodes/75",
+        "https://api.attackontitanapi.com/episodes/77",
+        "https://api.attackontitanapi.com/episodes/80",
+        "https://api.attackontitanapi.com/episodes/81",
+        "https://api.attackontitanapi.com/episodes/82"
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "id": 128,
+    "name": "Stohess District Mayor",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/c/c3/Stohess_District_Mayor_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20170514151051",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Stohess District",
+    "status": "Alive",
+    "occupation": "Mayor",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/25"
+    ]
+}

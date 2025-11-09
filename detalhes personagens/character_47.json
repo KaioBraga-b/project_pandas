@@ -1,0 +1,22 @@
+{
+    "id": 47,
+    "name": "Furlan Church",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/7/76/Furlan_Church_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20200926202820",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "Underground",
+    "residence": "Wall Maria",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/53"
+    ]
+}

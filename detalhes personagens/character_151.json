@@ -1,0 +1,37 @@
+{
+    "id": 151,
+    "name": "Dimo Reeves",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/4/41/Dimo_Reeves_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20180730020903",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Reeves family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/143",
+                "Unnamed wife and daughter"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Trost District",
+    "status": "Deceased",
+    "occupation": "Merchant",
+    "groups": [],
+    "roles": [
+        ""
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/2",
+        "https://api.attackontitanapi.com/episodes/6",
+        "https://api.attackontitanapi.com/episodes/38",
+        "https://api.attackontitanapi.com/episodes/39",
+        "https://api.attackontitanapi.com/episodes/40",
+        "https://api.attackontitanapi.com/episodes/47"
+    ]
+}

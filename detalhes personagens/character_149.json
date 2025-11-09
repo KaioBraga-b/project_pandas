@@ -1,0 +1,23 @@
+{
+    "id": 149,
+    "name": "Moses' mother",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/6/67/Moses%27_mother_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20170814200844",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Shiganshina District",
+    "status": "Unknown",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/1",
+        "https://api.attackontitanapi.com/episodes/48"
+    ]
+}

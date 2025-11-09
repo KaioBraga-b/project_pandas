@@ -1,0 +1,36 @@
+{
+    "id": 97,
+    "name": "Tom Xaver",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/a/ad/Tom_Xaver_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210322003839",
+    "alias": [
+        "Beast Titan"
+    ],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Male",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "unknown",
+    "residence": "Liberio",
+    "status": "Deceased",
+    "occupation": "Warrior",
+    "groups": [
+        {
+            "name": "Marleyan military",
+            "sub_groups": [
+                "Warriors"
+            ]
+        }
+    ],
+    "roles": [
+        "Beast Titans"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/56",
+        "https://api.attackontitanapi.com/episodes/73",
+        "https://api.attackontitanapi.com/episodes/74"
+    ]
+}

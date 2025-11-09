@@ -1,0 +1,33 @@
+{
+    "id": 163,
+    "name": "Mikasa's mother",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/3/36/Mikasa%27s_mother_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20171004200544",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Ackermann family",
+            "members": [
+                "Unnamed husband",
+                "https://api.attackontitanapi.com/characters/2",
+                "https://api.attackontitanapi.com/characters/125"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Wall Maria",
+    "status": "Deceased",
+    "occupation": "Gardener[1]",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/2",
+        "https://api.attackontitanapi.com/episodes/6",
+        "https://api.attackontitanapi.com/episodes/43"
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "id": 49,
+    "name": "Isabel Magnolia",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/8/8f/Isabel_Magnolia_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20170629015437",
+    "alias": [],
+    "species": [
+        "Human"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [],
+    "birthplace": "Underground",
+    "residence": "Wall Maria",
+    "status": "Deceased",
+    "occupation": "Soldier",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/53"
+    ]
+}

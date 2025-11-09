@@ -1,0 +1,33 @@
+{
+    "id": 154,
+    "name": "Sunny Springer",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/3/3b/Sunny_Springer_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20220220224438",
+    "alias": [],
+    "species": [
+        "Titan (formerly human)"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "unknown",
+    "relatives": [
+        {
+            "family": "Springer family",
+            "members": [
+                "Unnamed father",
+                "Unnamed mother",
+                "https://api.attackontitanapi.com/characters/4",
+                "https://api.attackontitanapi.com/characters/155"
+            ]
+        }
+    ],
+    "birthplace": "Ragako",
+    "residence": "Wall Rose",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/27",
+        "https://api.attackontitanapi.com/episodes/82"
+    ]
+}

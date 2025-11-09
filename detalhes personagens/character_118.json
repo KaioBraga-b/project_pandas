@@ -1,0 +1,43 @@
+{
+    "id": 118,
+    "name": "Lara Tybur",
+    "img": "https://static.wikia.nocookie.net/shingekinokyojin/images/a/ad/Lara_Tybur_%28Anime%29_character_image.png/revision/latest/scale-to-width-down/350?cb=20210117211125",
+    "alias": [
+        "War Hammer Titan"
+    ],
+    "species": [
+        "Human",
+        "Intelligent Titan"
+    ],
+    "gender": "Female",
+    "age": "unknown",
+    "height": "~15 m (War Hammer Titan form)",
+    "relatives": [
+        {
+            "family": "Tybur family",
+            "members": [
+                "https://api.attackontitanapi.com/characters/119",
+                "https://api.attackontitanapi.com/characters/114",
+                "https://api.attackontitanapi.com/characters/115",
+                "https://api.attackontitanapi.com/characters/116",
+                "https://api.attackontitanapi.com/characters/117",
+                "Unnamed sister-in-law",
+                "Unnamed niece"
+            ]
+        }
+    ],
+    "birthplace": "unknown",
+    "residence": "Marley",
+    "status": "Deceased",
+    "occupation": "unknown",
+    "groups": [],
+    "roles": [
+        "War Hammer Titans"
+    ],
+    "episodes": [
+        "https://api.attackontitanapi.com/episodes/63",
+        "https://api.attackontitanapi.com/episodes/65",
+        "https://api.attackontitanapi.com/episodes/66",
+        "https://api.attackontitanapi.com/episodes/87"
+    ]
+}
