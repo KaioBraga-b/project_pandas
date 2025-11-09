@@ -1,13 +1,14 @@
 # project_pandas
 
-README.md: Documentação do Projeto ETL de Personagens de Attack on TitanAqui está a documentação completa para o seu arquivo README.md, que você pode usar para apresentar o projeto no GitHub.⚔️ Pipeline ETL: Personagens de Attack on Titan (AOT)Este projeto implementa um pipeline de ETL (Extração, Transformação e Carga) modularizado para coletar, processar e persistir dados de personagens da API de Attack on Titan em um banco de dados PostgreSQL. O objetivo é demonstrar a construção de um fluxo de dados robusto e separação de responsabilidades.🎯 ObjetivoTransformar dados brutos e despadronizados da API em um conjunto de dados limpo, traduzido e estruturado, pronto para análise e consultas SQL.💻 Tecnologias UtilizadasCategoriaTecnologiaUso no ProjetoLinguagemPythonOrquestração de todo o pipeline.DadosPandas, NumPyConsolidação, limpeza (tratar NaN), normalização e tradução dos dados.ExtraçãorequestsConsumo da API REST.Cargapsycopg2Conexão e inserção eficiente de dados no PostgreSQL.Banco de DadosPostgreSQLArmazenamento final dos dados limpos.🛠️ Estrutura do ProjetoO pipeline é dividido em três arquivos principais, seguindo o padrão modular:/seu_diretorio
-├── detalhes_personagens/   # Pasta de saída dos JSONs brutos
-├── Transform.py             # Extração e Transformação (E & T)
-└── Load.py                  # Carga (L) e Conexão com o Banco
-⚙️ Detalhamento do Fluxo (ETL)O processo é iniciado pela execução do script Load.py, que chama as etapas de forma sequencial.1. Extração & Transformação (Transform.py)O script Transform.py é responsável por preparar os dados e possui as seguintes funções:FunçãoDescriçãoload_character_detailsColeta detalhes da API, salva em JSONs individuais e consolida todos em uma lista Python.transform_to_dataframeConverte a lista de JSONs em um DataFrame do Pandas.flatten_species_columnRemove listas aninhadas (ex: ['Human'] vira 'Human').handle_unknown_ageSubstitui valores desconhecidos (ex: 'unknown') na coluna de idade por np.nan.selected_columns / renamed_columnsFiltra colunas relevantes e as renomeia para português (name -> Nome, etc.).translate_species/gender/statusTraduz valores categóricos (ex: Male para Homem, Deceased para Morto).get_final_dataframeOrquestra todas as transformações e retorna o DataFrame final, pronto para carga.2. Carga (Load.py)O script Load.py é responsável por persistir o resultado no PostgreSQL:Conexão: Estabelece a conexão com o banco de dados usando as credenciais definidas.Criação da Tabela: Executa uma query SQL (CREATE TABLE IF NOT EXISTS) para garantir que a tabela personagens_aot exista.Carregamento: Utiliza o método eficiente copy_from do psycopg2 para inserir o DataFrame inteiro na tabela, garantindo rapidez e tratando os valores nulos (NULL) corretamente.🚀 Como Executar o PipelineClone o repositório:Bashgit clone [LINK-DO-SEU-REPOSITÓRIO]
-cd [pasta-do-projeto]
-Crie e ative o ambiente virtual:Bashpython -m venv .venv
-source .venv/bin/activate  # No Linux/macOS
-# .venv\Scripts\activate   # No Windows
-Instale as dependências:Bashpip install pandas numpy requests psycopg2-binary tabulate
-Configure o Banco de Dados:Certifique-se de que sua instância PostgreSQL esteja rodando.Crie um banco de dados chamado aot_db (ou ajuste as credenciais no Load.py).Execute a Extração e Carga:O processo de ETL completo é iniciado pela execução do módulo de carga:Bashpython Load.py
+README.md:
+🛠️ Tecnologias Principais
+
+Linguagem: Python
+
+Extração/Carga: requests, psycopg2
+
+Transformação/Análise: Pandas, NumPy
+
+Banco de Dados: PostgreSQL
+
+
